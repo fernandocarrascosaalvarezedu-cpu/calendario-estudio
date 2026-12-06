@@ -1,6 +1,6 @@
 {
-  "name": "Calendario de estudio",
-  "short_name": "Calendario",
+  "name": "Estudiario",
+  "short_name": "Estudiario",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
